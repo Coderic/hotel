@@ -1,0 +1,24 @@
+{
+  "name": "Hotel",
+  "description": "Reserva de alojamiento con disponibilidad en tiempo real.",
+  "keywords": [
+    "relay",
+    "alojamiento",
+    "tiempo-real"
+  ],
+  "website": "https://io.coderic.net/hotel/",
+  "repository": "https://github.com/Coderic/hotel",
+  "success_url": "/",
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ],
+  "stack": "heroku-24"
+}
